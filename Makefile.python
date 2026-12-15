@@ -2,7 +2,7 @@
 # Auto-included by main Makefile when .scaffold contains 'python'.
 # Run `make help` for available recipes.
 
-.PHONY: ruff complexity duplication lint_hardcoded_paths test_all test_quick test_coverage type_check validate validate_quick quick_validate docs_serve docs_build
+.PHONY: ruff complexity duplication lint_hardcoded_paths test_all test_quick test_coverage type_check validate validate_quick quick_validate
 
 # MARK: python sanity
 
@@ -66,11 +66,3 @@ quick_validate:  ## Fast development cycle validation
 	-$(MAKE) -s complexity
 	-$(MAKE) -s lint_hardcoded_paths
 	echo "Quick validation completed (check output for any failures)"
-
-# MARK: python docs
-
-docs_serve:  ## Serve MkDocs documentation locally
-	uv run mkdocs serve
-
-docs_build:  ## Build MkDocs documentation
-	uv run mkdocs build
